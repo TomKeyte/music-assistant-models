@@ -723,6 +723,6 @@ MediaItemType = (
     | SoundEffect
     | Genre
     | AudioSource
-    | MediaCollection
+    | MediaCollection[Any]
 )
 PlayableMediaItemType = Track | Radio | Audiobook | PodcastEpisode | SoundEffect | AudioSource
